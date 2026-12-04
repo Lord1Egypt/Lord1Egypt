@@ -7,7 +7,9 @@
   <a href="#selected-work">Selected work</a> &nbsp;·&nbsp;
   <a href="#the-wider-ecosystem">The ecosystem</a> &nbsp;·&nbsp;
   <a href="#engineering-toolkit">Toolkit</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Lord1Egypt?tab=repositories">All repositories</a>
+  <a href="https://github.com/Lord1Egypt?tab=repositories">All repositories</a> &nbsp;·&nbsp;
+  <a href="https://lord1egypt.com">lord1egypt.com</a> &nbsp;·&nbsp;
+  <a href="https://kemetforge.com">kemetforge.com</a>
 </p>
 
 ### From intelligent agents to the systems underneath.
